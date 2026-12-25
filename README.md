@@ -1,10 +1,12 @@
 # Swastik Gyawali — Portfolio
 
-Live at https://swastikgyawali.com.np. Plain HTML, CSS and JavaScript, with no build step and no dependencies.
+Live at https://swastikgyawali.com.np. Plain HTML, CSS and JavaScript, with no build step.
 
 ## Preview locally
 
     python -m http.server 3000
+
+`pnpm install && pnpm dev` also works.
 
 Then open http://localhost:3000.
 
