@@ -173,3 +173,4 @@ h1, h2, h3, h4 { font-family: var(--head); line-height: 1.2; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal.will-reveal { opacity: 1; translate: none; }
 }
+#skills .grid { grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }

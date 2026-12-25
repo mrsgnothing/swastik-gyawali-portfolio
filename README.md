@@ -1,16 +1,20 @@
 # Swastik Gyawali — Portfolio
 
-Personal portfolio at https://www.swastikgyawali.com.np, built with plain HTML, CSS and JavaScript. There is no build step.
+Live at https://swastikgyawali.com.np. Plain HTML, CSS and JavaScript, with no build step and no dependencies.
 
-## Run locally
+## Preview locally
 
-    pnpm install
-    pnpm dev
+    python -m http.server 3000
 
 Then open http://localhost:3000.
 
-## Notes
+## Hosting
 
-- Security headers are in `_headers` (Netlify, Cloudflare Pages) and `vercel.json` (Vercel). GitHub Pages ignores both; the page also sets a Content-Security-Policy meta tag.
-- Fonts (Inter and Space Grotesk, SIL Open Font License) are served from `fonts/`.
+- The domain is set up on GitHub Pages (`CNAME`), which publishes the `main` branch.
+- Cloudflare Workers Builds also builds each push. It reads the security headers in `_headers`.
+- GitHub Pages ignores `_headers`. There, only the Content-Security-Policy and referrer policy set in `index.html` apply.
+
+## Other notes
+
+- Inter and Space Grotesk (SIL Open Font License) are served from `fonts/`.
 - The contact form posts to Formspree.
